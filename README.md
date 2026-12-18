@@ -174,10 +174,3 @@ talking points if this is for a resume/hackathon):
 
 ---
 
-## 6. Notes for your resume/report
-
-You can describe this build as: *"Rebuilt ArtisanConnect with a modular MERN backend (10+ Mongoose models,
-role-based JWT auth, geospatial search) and a redesigned React frontend, adding course enrollment with
-progress tracking, a handmade-goods marketplace with checkout, and exhibition ticketing with artisan
-stall requests — extending the original code-a-thon prototype into a production-shaped multi-sided
-platform."*
