@@ -12,7 +12,7 @@ const rateLimit = require('express-rate-limit');
 const connectDB = require('./config/db');
 const { errorHandler, notFound } = require('./middleware/errorHandler');
 
-connectDB();
+await connectDB();
 
 const app = express();
 
