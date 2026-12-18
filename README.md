@@ -8,6 +8,8 @@
 ![Database](https://img.shields.io/badge/Database-MongoDB-darkgreen)
 ![Development](https://img.shields.io/badge/Development-In%20Progress-orange)
 
+Live Project: https://artisan-connect-phi.vercel.app/
+
 ---
 
 ## 1. Project Overview
