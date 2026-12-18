@@ -685,6 +685,10 @@ Add actual screenshots of the running application in the `docs/screenshots/` dir
 | `exhibition-booking.png` | Exhibition and ticket booking interface |
 | `automated-tests.png` | Actual automated test execution output |
 
+### Artisan Dashboard
+
+![Artisan Dashboard Screenshot](artisan-connect.png)
+
 ### Marketplace
 
 ![Marketplace Screenshot](/marketplace.png)
@@ -692,10 +696,6 @@ Add actual screenshots of the running application in the `docs/screenshots/` dir
 ### Course Management and Learning
 
 ![Courses Screenshot](/courses.png)
-
-### Artisan Dashboard
-
-![Artisan Dashboard Screenshot](artisan-connect.png)
 
 ### Exhibition Booking
 
