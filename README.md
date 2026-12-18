@@ -543,17 +543,6 @@ If Jest is configured:
 npm test -- --runInBand
 ```
 
-### Test Execution Results
-
-Fill this table after running the actual test suite.
-
-| Metric | Result |
-|---|---|
-| Total tests executed | To be updated |
-| Passed | To be updated |
-| Failed | To be updated |
-| Skipped | To be updated |
-| Test execution date | To be updated |
 
 ### Manual Testing
 
@@ -599,9 +588,6 @@ The following activities form the assessment's AI-assisted development workflow.
 - Attempt to modify protected ownership fields.
 - Verify that resource ownership remains unchanged.
 
-**Evidence:** `docs/code0-evidence/activity-1-ownership/`
-
-**Final outcome:** [Document actual changes and test results.]
 
 #### Activity 2: Order Inventory Integrity
 
@@ -621,9 +607,6 @@ The following activities form the assessment's AI-assisted development workflow.
 - Test concurrent purchases.
 - Verify stock consistency after failed operations.
 
-**Evidence:** `docs/code0-evidence/activity-2-inventory/`
-
-**Final outcome:** [Document actual changes and test results.]
 
 #### Activity 3: Exhibition Ticket Capacity
 
@@ -642,10 +625,6 @@ The following activities form the assessment's AI-assisted development workflow.
 - Test simultaneous booking requests.
 - Test repeated check-ins.
 
-**Evidence:** `docs/code0-evidence/activity-3-tickets/`
-
-**Final outcome:** [Document actual changes and test results.]
-
 #### Activity 4: Automated Backend Testing
 
 **Objective:** Introduce automated tests for important application workflows.
@@ -662,10 +641,6 @@ The following activities form the assessment's AI-assisted development workflow.
 - Inspect passed and failed test cases.
 - Verify database isolation.
 - Correct invalid test assumptions.
-
-**Evidence:** `docs/code0-evidence/activity-4-testing/`
-
-**Final outcome:** [Document actual test count and results.]
 
 #### Activity 5: Debugging and Code Quality Review
 
@@ -684,9 +659,6 @@ The following activities form the assessment's AI-assisted development workflow.
 - Run the complete test suite.
 - Manually verify important application workflows.
 
-**Evidence:** `docs/code0-evidence/activity-5-debugging/`
-
-**Final outcome:** [Document actual fixes and verification results.]
 
 ### AI Usage Principles
 
@@ -729,9 +701,7 @@ Add actual screenshots of the running application in the `docs/screenshots/` dir
 
 ![Exhibition Screenshot](exhibition.png)
 
-### Automated Testing
 
-![Automated Testing Screenshot](docs/screenshots/automated-tests.png)
 
 *Replace these image paths with the actual screenshots before submission.*
 
